@@ -1,50 +1,29 @@
-# Welcome to your Expo app 👋
+# 🎬 MovieMatch AI - Мобилно приложение
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Това е иновативно мобилно приложение за персонализирани филмови препоръки, разработено за курса по [Име на твоята дисциплина]. Приложението използва последно поколение изкуствен интелект, за да анализира потребителските предпочитания.
 
-## Get started
+---
 
-1. Install dependencies
+## 🌟 Основни функционалности
+- **AI Movie Engine:** Интеграция с модела **Gemini 2.5 Flash** на Google за генериране на интелигентни отговори.
+- **Natural Language Processing:** Потребителите могат да описват какво им се гледа на свободен текст (на български или английски).
+- **Dark Mode UI:** Модерен и чист интерфейс, оптимизиран за мобилни устройства.
+- **Бонус:** Разработено като мобилно приложение.
 
+---
+
+## 🛠️ Технически стек
+- **Frontend:** React Native с Expo SDK.
+- **Navigation:** Expo Router.
+- **AI Integration:** Google Generative AI API (Gemini API).
+- **Styling:** StyleSheet (CSS-in-JS).
+
+---
+
+## 🚀 Инструкции за инсталиране и стартиране
+
+Следвайте тези стъпки, за да тествате приложението локално:
+
+1. **Клонирайте проекта:**
    ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+   git clone https://github.com/stu2301261077-hub/moviematch
